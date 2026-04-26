@@ -1,0 +1,9 @@
+logs/
+*.log
+.env
+credentials
+service_account.json
+__pycache__/
+*.pyc
+venv/
+*.pid
